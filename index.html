@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>親子理財・經濟啟蒙書單｜寶可夢星際探險理財營 延伸閱讀</title>
+<meta name="description" content="寶可夢星際探險理財營的延伸閱讀書單，精選適合小學生親子共讀的理財、經濟、金錢啟蒙好書，可依年齡與主題篩選。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💰</text></svg>">
+<style>
+:root{--bg:#FBF8F1; --card:#FFFFFF; --ink:#3F3526; --ink2:#7C6E58; --line:#ECE3D2;
+  --accent:#E0A93B; --shelf:#D9892F; --plus:#7FA6B8;}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+body{margin:0; background:var(--bg); color:var(--ink);
+  font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif; font-size:16px; line-height:1.6}
+header{padding:26px 16px 6px; text-align:center; max-width:1100px; margin:0 auto}
+h1{font-size:1.55rem; margin:0 0 6px; letter-spacing:.04em}
+.sub{color:var(--ink2); font-size:.9rem; margin:0 0 4px}
+.intro{color:var(--ink2); font-size:.85rem; max-width:580px; margin:8px auto 0}
+.legend{display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin:12px auto 0; font-size:.78rem; color:var(--ink2)}
+.legend span{display:inline-flex; align-items:center; gap:5px}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block}
+.toolbar{position:sticky; top:0; z-index:10; background:rgba(251,248,241,.96); backdrop-filter:blur(6px);
+  padding:10px 12px; border-bottom:1px solid var(--line)}
+.toolbar-inner{max-width:1100px; margin:0 auto}
+.search{display:flex; align-items:center; gap:8px; background:var(--card); border:1.5px solid var(--line);
+  border-radius:24px; padding:8px 16px; margin-bottom:10px}
+.search input{flex:1; border:none; outline:none; font-size:1rem; background:transparent; color:var(--ink); min-width:0}
+.filt-label{font-size:.72rem; color:var(--ink2); margin:2px 4px 3px; font-weight:600}
+.chips{display:flex; gap:6px; overflow-x:auto; padding-bottom:6px; scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto; border:1.5px solid var(--line); background:var(--card); color:var(--ink2);
+  border-radius:18px; padding:5px 13px; font-size:.85rem; cursor:pointer; white-space:nowrap; transition:.15s}
+.chip.on{color:#fff; border-color:transparent; background:var(--chipc,var(--accent)); font-weight:600}
+.count{max-width:1100px; margin:14px auto 0; padding:0 16px; color:var(--ink2); font-size:.85rem}
+.grid{max-width:1100px; margin:8px auto 40px; padding:0 16px;
+  display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+@media(min-width:600px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:880px){.grid{grid-template-columns:repeat(4,1fr)}}
+.section-title{grid-column:1/-1; display:flex; align-items:baseline; gap:10px; margin:18px 0 2px; padding-bottom:6px; border-bottom:2px solid var(--line)}
+.section-title b{font-size:1.05rem; color:var(--ink)}
+.section-title span{font-size:.78rem; color:var(--ink2)}
+.card{background:var(--card); border-radius:14px; overflow:hidden; border:1px solid var(--line);
+  cursor:pointer; display:flex; flex-direction:column; transition:transform .15s, box-shadow .15s; position:relative}
+.card:hover{transform:translateY(-3px); box-shadow:0 8px 20px rgba(63,53,38,.12)}
+.cover{aspect-ratio:3/3.8; background:#F4EEE2; display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative}
+.cover img{width:100%; height:100%; object-fit:contain}
+.cover .ph{font-size:1rem; font-weight:700; color:#fff; width:100%; height:100%; display:flex; align-items:center; justify-content:center; padding:14px; text-align:center; line-height:1.5}
+.tag{position:absolute; top:8px; left:8px; font-size:.68rem; color:#fff; padding:3px 9px; border-radius:12px; background:var(--tagc,#999); font-weight:600; box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.own{position:absolute; top:8px; right:8px; font-size:.66rem; padding:3px 8px; border-radius:11px; font-weight:700; color:#fff}
+.own.shelf{background:var(--shelf)} .own.plus{background:var(--plus)}
+.body{padding:9px 12px 12px; display:flex; flex-direction:column; gap:5px; flex:1}
+.name{font-weight:700; font-size:.92rem; line-height:1.35}
+.serln{font-size:.7rem; color:var(--ink2)}
+.ages{display:flex; flex-wrap:wrap; gap:4px}
+.age{font-size:.66rem; background:#F4EEE2; color:var(--ink2); border-radius:9px; padding:2px 7px}
+.note{font-size:.78rem; color:var(--ink2); line-height:1.45}
+.camp{font-size:.72rem; color:#C2410C; background:#FFF1E6; border-radius:8px; padding:3px 7px; align-self:flex-start; font-weight:600}
+.empty{text-align:center; color:var(--ink2); padding:60px 20px; grid-column:1/-1}
+.overlay{position:fixed; inset:0; background:rgba(45,36,24,.55); z-index:50; display:none; align-items:flex-end; justify-content:center}
+.overlay.show{display:flex}
+@media(min-width:680px){.overlay.show{align-items:center}}
+.modal{background:var(--card); width:100%; max-width:680px; max-height:88vh; overflow-y:auto; border-radius:20px 20px 0 0; padding:20px; position:relative}
+@media(min-width:680px){.modal{border-radius:20px}}
+.modal .close{position:absolute; top:12px; right:12px; border:none; background:#F4EEE2; width:34px; height:34px; border-radius:50%; font-size:1.05rem; cursor:pointer; color:var(--ink2)}
+.m-head{display:flex; gap:16px; margin-bottom:14px}
+.m-cover{flex:0 0 38%; max-width:200px; border-radius:10px; overflow:hidden; background:#F4EEE2; align-self:flex-start}
+.m-cover img{width:100%; display:block}
+.m-cover .ph{padding:24px 14px; text-align:center; color:#fff; font-weight:700}
+.m-info{flex:1; min-width:0}
+.m-info h2{font-size:1.12rem; margin:2px 0 8px; line-height:1.4}
+.m-theme{display:inline-block; font-size:.76rem; color:#fff; padding:3px 11px; border-radius:13px; background:var(--tagc,#999); font-weight:600; margin:0 6px 8px 0}
+.m-meta{font-size:.82rem; color:var(--ink2); margin:2px 0}
+.m-sec{margin-top:12px}
+.m-sec h3{font-size:.82rem; color:var(--accent); margin:0 0 4px; letter-spacing:.06em}
+.m-sec p{margin:0; font-size:.9rem}
+.m-link{display:inline-block; margin-top:16px; background:var(--accent); color:#fff; text-decoration:none; padding:9px 18px; border-radius:22px; font-size:.9rem; font-weight:600}
+footer{border-top:1px solid var(--line); padding:22px 16px 40px; text-align:center; color:var(--ink2); font-size:.75rem; line-height:1.8}
+footer .src{max-width:640px; margin:0 auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>💰 親子理財・經濟啟蒙書單</h1>
+  <p class="sub">寶可夢星際探險・暑假理財營　延伸閱讀</p>
+  <p class="intro">營隊結束後，想和孩子繼續聊聊「錢」嗎？依孩子的<b>年齡</b>和你想聊的<b>主題</b >挑選，書照系列排在一起。點卡片看簡介。</p>
+  <div class="legend">
+    <span><i class="dot" style="background:var(--shelf)"></i>📕 老師書架（營隊現場用過）</span>
+    <span><i class="dot" style="background:var(--plus)"></i>✨ 延伸推薦</span>
+    <span>🎯 呼應營隊主題</span>
+  </div>
+</header>
+<div class="toolbar"><div class="toolbar-inner">
+  <div class="search">🔍<input id="q" type="search" placeholder="搜尋書名、作者或關鍵字…"></div>
+  <div class="filt-label">📚 主題</div>
+  <div class="chips" id="themeChips"></div>
+  <div class="filt-label">👧 年齡</div>
+  <div class="chips" id="ageChips"></div>
+</div></div>
+<div class="count" id="count"></div>
+<main class="grid" id="grid"></main>
+<div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
+<footer><div class="src">
+  寶可夢星際探險暑假理財營・延伸閱讀書單。書目部分選自文化部「中小學生讀物選介」獲選書單。<br>
+  書封圖片取自網路書店與出版社官網，版權均屬原出版社所有，本頁僅供非營利親子閱讀推廣參考。
+</div></footer>
+<script src="books.js"></script>
+<script>
+const THEMES = ['💰 認識錢','🛒 聰明消費','🐷 存錢儲蓄','💼 賺錢工作','📈 投資理財','🌍 經濟思維'];
+const AGES = ['學齡前','小學低年級','小學中年級','小學高年級','國中'];
+const COLOR = {'💰':'#E0A93B','🛒':'#E8924A','🐷':'#E27BA0','💼':'#5B8DBE','📈':'#4CAF7D','🌍':'#6B7F9E'};
+const colorOf = t => COLOR[[...t][0]] || '#999';
+let fTheme=null, fAge=null, fQ='';
+function chip(label,color,on,cb){const el=document.createElement('button');el.className='chip'+(on?' on':'');el.textContent=label;el.style.setProperty('--chipc',color);el.onclick=cb;return el;}
+function renderChips(){
+  const tc=document.getElementById('themeChips');tc.innerHTML='';
+  tc.appendChild(chip('全部','#9C8255',fTheme===null,()=>{fTheme=null;render();}));
+  THEMES.forEach(t=>tc.appendChild(chip(t,colorOf(t),fTheme===t,()=>{fTheme=(fTheme===t?null:t);render();})));
+  const ac=document.getElementById('ageChips');ac.innerHTML='';
+  ac.appendChild(chip('全部','#9C8255',fAge===null,()=>{fAge=null;render();}));
+  AGES.forEach(a=>ac.appendChild(chip(a,'#5B8DBE',fAge===a,()=>{fAge=(fAge===a?null:a);render();})));
+}
+function match(b){
+  if(fTheme && b.theme!==fTheme) return false;
+  if(fAge && !b.a.includes(fAge)) return false;
+  if(fQ){const hay=(b.n+b.au+b.pu+b.note+b.ser).toLowerCase(); if(!hay.includes(fQ)) return false;}
+  return true;
+}
+function ph(b){return `<div class="ph" style="background:${colorOf(b.theme)}">${b.n.slice(0,10)}</div>`;}
+function ownLabel(b){return b.own==='shelf'?'<span class="own shelf">📕 書架</span>':'<span class="own plus">✨ 推薦</span>';}
+function render(){
+  renderChips();
+  const grid=document.getElementById('grid');grid.innerHTML='';
+  const list=BOOKS.filter(match);
+  document.getElementById('count').textContent=`顯示 ${list.length} / ${BOOKS.length} 本`;
+  if(!list.length){grid.innerHTML='<div class="empty">沒有符合的書，換個條件試試 🙂</div>';return;}
+  let curSer=null;
+  list.forEach(b=>{
+    if(b.ser!==curSer){
+      curSer=b.ser;
+      const h=document.createElement('div'); h.className='section-title';
+      h.innerHTML=`<b>${b.ser}</b><span>${b.setn||''}</span>`;
+      grid.appendChild(h);
+    }
+    const c=document.createElement('div');c.className='card';
+    const cover=b.c?`<img src="covers/${b.c}" alt="${b.n}">`:ph(b);
+    const camp=b.camp?`<span class="camp">🎯 ${b.camp.replace('★','')}</span>`:'';
+    const serln=b.vol?`<div class="serln">${b.ser} ${b.vol}</div>`:'';
+    c.innerHTML=`<div class="cover" style="--tagc:${colorOf(b.theme)}">${cover}<span class="tag">${b.theme}</span>${ownLabel(b)}</div>
+      <div class="body"><div class="name">${b.n}</div>${serln}
+      <div class="ages">${b.a.map(a=>`<span class="age">${a}</span>`).join('')}</div>
+      <div class="note">${b.note}</div>${camp}</div>`;
+    c.onclick=()=>openModal(b);grid.appendChild(c);
+  });
+}
+function openModal(b){
+  const m=document.getElementById('modal');
+  const cover=b.c?`<img src="covers/${b.c}" alt="${b.n}">`:ph(b);
+  const camp=b.camp?`<div class="m-sec"><h3>🎯 呼應營隊</h3><p>這本和營隊教的「${b.camp.replace('★','')}」直接相關。</p></div>`:'';
+  const burl='https://search.books.com.tw/search/query/key/'+encodeURIComponent(b.n);
+  m.innerHTML=`<button class="close" onclick="closeModal()">✕</button>
+    <div class="m-head"><div class="m-cover">${cover}</div>
+      <div class="m-info">
+        <span class="m-theme" style="--tagc:${colorOf(b.theme)}">${b.theme}</span>
+        ${b.own==='shelf'?'<span class="m-theme" style="--tagc:var(--shelf)">📕 老師書架</span>':'<span class="m-theme" style="--tagc:var(--plus)">✨ 延伸推薦</span>'}
+        <h2>${b.n}</h2>
+        <p class="m-meta">✍️ ${b.au||'—'}</p>
+        <p class="m-meta">🏠 ${b.pu}｜${b.ser}${b.vol?' '+b.vol:''}${b.setn?'（'+b.setn+'）':''}</p>
+        <p class="m-meta">👧 適讀：${b.a.join('、')}</p>
+      </div></div>
+    <div class="m-sec"><h3>📖 這本書在談</h3><p>${b.note}</p></div>${camp}
+    <a class="m-link" href="${burl}" target="_blank" rel="noopener">🔍 上博客來找這本書</a>`;
+  document.getElementById('overlay').classList.add('show');document.body.style.overflow='hidden';
+}
+function closeModal(){document.getElementById('overlay').classList.remove('show');document.body.style.overflow='';}
+document.getElementById('overlay').onclick=e=>{if(e.target.id==='overlay')closeModal();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+document.getElementById('q').oninput=e=>{fQ=e.target.value.trim().toLowerCase();render();};
+render();
+</script>
+</body>
+</html>
